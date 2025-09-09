@@ -1,0 +1,60 @@
+header {
+            background-color: brown;
+}
+
+.menu {
+                display: flex;
+}
+
+.mainmenu {
+            display: flex;
+}
+
+.menubar {
+            margin-left: 37rem;
+	
+}
+	
+nav ul {
+            display: flex;
+}
+
+body {
+            margin:0;
+            padding:0;
+            text-align: center;
+}
+
+.image-text {
+            position:absolute;
+            top:15%;
+            left:50%;
+            transform: translate(-50%,-50%);
+            font-size: 23px;
+}
+
+img {
+            margin-right: 25px;
+
+}
+
+footer {
+            background-color: black;
+}
+
+
+
+p {
+            color: aliceblue;
+            text-align: center;
+}
+
+h4{
+color:aliceblue;
+margin-left:3px;
+text-align:center;
+justify-content:center;
+font-family:Arial;
+}
+
+    
